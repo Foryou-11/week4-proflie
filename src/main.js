@@ -1,6 +1,6 @@
 import { HomePage } from './pages/home.js'
 import { AdminPage } from './pages/admin.js'
-import { AboutPage } from './pages/about.js'
+import { AboutPage } from './pages/About.js'
 import { ContactPage } from './pages/Contact.js'
 const routes = {
 '/': HomePage,
